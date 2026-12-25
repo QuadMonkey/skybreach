@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b10" />
+    <meta name="description" content="Stop the alien fleet before it lands. A 3D take on the classic arcade shooter." />
+    <link rel="icon" type="image/svg+xml" href="/src/assets/logo/icon.svg" />
+    <title>Skybreach</title>
+    <style>
+      body { margin: 0; background: #080b10; }
+      #boot { position: fixed; inset: 0; display: grid; place-items: center; color: #c9ced4; font: 16px system-ui, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="app"><div id="boot">Loading…</div></div>
+    <script>
+      if (location.protocol === 'file:') document.getElementById('boot').textContent = 'To play, open https://quadmonkey.github.io/skybreach/';
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #e8edf2;
+  background: #05070a;
+  font-synthesis: none;
+  font-variant-numeric: tabular-nums;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { user-select: none; }
+canvas { display: block; width: 100%; height: 100%; }
+button, input, select { font: inherit; }
+
+#debug-stats { position: fixed; top: 100px; left: 20px; z-index: 10; padding: 10px; background: #000c; color: #e8edf2; pointer-events: none; }
