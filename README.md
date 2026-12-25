@@ -57,10 +57,10 @@ While `npm run dev` is running, `http://localhost:5173/?wave=20` starts at wave 
 
 ## Licence and credit
 
-© 2026 QuadMonkey. Skybreach is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share it and build on it if you give credit, link to the licence, say what you changed, and do not use it commercially.
+© 2026 [QuadMonkey](https://github.com/QuadMonkey). Skybreach is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share it and build on it if you credit QuadMonkey, link to the licence, say what you changed, and do not use it commercially.
 
 Please credit it like this, where people will see it:
 
-> Skybreach by QuadMonkey (https://quadmonkey.github.io/skybreach/), licensed under CC BY-NC 4.0
+> [Skybreach](https://quadmonkey.github.io/skybreach/) by [QuadMonkey](https://github.com/QuadMonkey), licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
 Three.js and the B612 font keep their own licences, in `LICENSES.txt`.
