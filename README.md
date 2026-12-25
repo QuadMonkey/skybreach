@@ -55,6 +55,12 @@ Easy, Normal and Hard play the 25-wave campaign, and **Continue** starts from th
 
 While `npm run dev` is running, `http://localhost:5173/?wave=20` starts at wave 20. Add `&ship=kestrel|anvil`, `&weapon=scatter|lance`, `&mode=BossRush`, or `&intro` to keep the intro.
 
-## Licences
+## Licence and credit
 
-The game is under the MIT licence (`LICENSE`). `LICENSES.txt` covers Three.js and the B612 font.
+© 2026 QuadMonkey. Skybreach is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share it and build on it if you give credit, link to the licence, say what you changed, and do not use it commercially.
+
+Please credit it like this, where people will see it:
+
+> Skybreach by QuadMonkey (https://quadmonkey.github.io/skybreach/), licensed under CC BY-NC 4.0
+
+Three.js and the B612 font keep their own licences, in `LICENSES.txt`.
